@@ -11,7 +11,7 @@ Técnico en Programación de Software (SENA) y estudiante de Tecnología en Info
 | Proyecto | Qué es | Tecnologías |
 |---|---|---|
 | **[Offero](https://github.com/diegodani2030/App-Offero)** · [demo](https://app-offero.vercel.app) | Plataforma web donde personas y empresas publican solicitudes y reciben cotizaciones. Proyecto universitario en equipo: soy Product Owner y Scrum Master, y desarrollé la autenticación, los roles y el módulo de cotizaciones. | Next.js, React, Supabase, Tailwind CSS, Vercel |
-| **[Raíces del Fogón](https://github.com/diegodani2030/menu_restaurante)** | Sistema web para un restaurante: menú en línea, registro de clientes, pedidos con seguimiento y panel de administración. Proyecto formativo del SENA. | React + Vite, API REST en PHP 8 (PDO), MySQL |
+| **[Raíces del Fogón](https://github.com/diegodani2030/menu_restaurante)** | Sistema web para un restaurante: menú en línea, registro de clientes, pedidos con seguimiento y panel de administración. Proyecto independiente. | React + Vite, API REST en PHP 8 (PDO), MySQL |
 | **[Manufacturas Plásticas Pedraza](https://manufacturasplasticaspedraza.com)** | Sitio web corporativo que desarrollé como freelance, con SEO técnico y medición en Google Analytics. El código es privado del cliente. | Next.js, React, Tailwind CSS, Google Tag Manager |
 
 ## Tecnologías
